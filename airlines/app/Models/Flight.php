@@ -1,0 +1,27 @@
+<?php
+// \app\Models\Flight.php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Flight extends Model
+{
+    /**
+     * The attributes that are mass assignable.
+     *
+     * @var array
+     */
+    protected $fillable = [
+        'departure_date',
+        'departure_time',
+        'arrival_date',
+        'arrival_time',
+        'departure_airport',
+        'arrival_airport',
+        'flight_number',
+        'airline_name',
+        'available_seats',
+    ];
+    
+}
